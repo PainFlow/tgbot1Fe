@@ -1,0 +1,20 @@
+{
+  "name": "tgbot1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "tgbot1.js",
+  "scripts": {
+    "start": "node tgbot1.js",
+    "dev": "nodemon tgbot1.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.67.0",
+    "nodemon": "^3.1.14",
+    "telegraf": "^4.16.3"
+  }
+}
